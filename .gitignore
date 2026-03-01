@@ -1,0 +1,9 @@
+# Python virtual environment
+api-lab-env/
+
+# Log files
+app.log
+
+# Compiled Python files
+__pycache__/
+*.pyc
